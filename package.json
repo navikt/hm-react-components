@@ -30,7 +30,7 @@
     "@storybook/addon-links": "7.0.8",
     "@storybook/blocks": "7.0.8",
     "@storybook/react": "7.0.8",
-    "@storybook/react-webpack5": "7.0.8",
+    "@storybook/react-webpack5": "11.0.5",
     "@storybook/testing-library": "0.0.14-next.2",
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^14.0.0",
